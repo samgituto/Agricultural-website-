@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WEBPAGE</title> 
+    <style>
+        body{
+            background-color: lightslategray;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        h1{
+            color: blue;
+    }
+      h2{
+            color: rgb(72, 72, 212);
+        text-align: center;
+    }
+    p{color: #ffffff;
+font-size: medium;
+    }
+    a:hover{
+        color: orange;
+    }
+    button{
+        background-color: blue;
+        color: #ffffff;
+        padding: 10px;
+        border: none;
+        font-size: medium;
+    }
+    ul{
+        list-style-type: none;
+        background-color: black;
+        font-size: 20px;
+    }
+    li{
+        display: inline;
+        margin-right: 20px;
+        color: #ffffff;
+        font-size: medium;
+    }
+    </style>
+</head>
+<body>
+    <h1>I love IT</h1>
+    <p>This is my website</p>
+    <button onclick="showMessage()"> 
+        Click me
+    </button>
+   <script> function showMessage(){
+        alert("welcome");
+    }
+    </script>
+    <ul>
+        <li>home</li>
+         <li><a href="about.html">about</a></li>
+          <li>contact</li>
+    </ul>
+    <hr>
+<h2>My contacts</h2>
+<p><b>Nairobi, Kenya <br>
+Westlands Area, <br>
+P.O BOX 234</b></p>
+<button onclick="changeText()">
+    Contact me
+</button>
+<p id="message"></p>
+<script>
+function changeText(){
+    document.getElementById("message").innerHTML ="thank for contacting me";
+}
+</script>
+<h2>
+my skills
+</h2>
+<p>
+  <ul> 
+    <li>html</li>
+    <li>css</li>
+    <li>javacript</li> 
+    </ul>
+
+    <ol>
+        <li>html</li>
+        <li>css</li>
+    </ol>
+    <ul>
+        <li>backend
+            <ul>
+                <li>php</li>
+                <li>python</li>
+            </ul>
+        </li>
+    </ul>
+    </p>
+</html>
